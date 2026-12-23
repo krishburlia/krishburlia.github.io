@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>58同城首页官网_本地生活服务平台_租房招聘二手交易</title>
+<meta name="description" content="58同城首页官网专注本地生活服务，提供房屋租售、招聘求职、二手交易、家政维修等分类信息，覆盖全国城市，助你高效找房找工作找服务。">
+<meta name="keywords" content="58同城首页官网,58同城,本地生活服务,租房,招聘,二手交易,家政维修">
+<meta name="author" content="58同城首页官网">
+<link rel="canonical" href="https://www.58.com/">
+<meta property="og:title" content="58同城首页官网_本地生活服务平台">
+<meta property="og:description" content="58同城首页官网聚合本地租房、招聘、二手交易与生活服务信息，让城市生活更简单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "58同城首页官网",
+  "alternateName": ["58同城", "58本地生活服务平台"],
+  "url": "https://www.58.com/",
+  "description": "58同城首页官网专注本地生活服务，提供房屋租售、招聘求职、二手交易、家政维修等分类信息。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "58同城",
+    "url": "https://www.58.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.58.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f6feb;
+  --primary-dark:#1552b8;
+  --primary-light:#e8f1ff;
+  --accent:#ff7a2f;
+  --ink:#16202f;
+  --ink-soft:#4a5a70;
+  --muted:#7d8ca3;
+  --line:#e3e9f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,52,102,.08);
+  --shadow-hover:0 14px 36px rgba(21,52,102,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);white-space:nowrap;flex:0 0 auto;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;font-size:1.5rem;line-height:1;padding:.25rem .5rem;color:var(--ink);
+  border:1px solid var(--line);border-radius:8px;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+.header-search{position:relative;flex:1 1 220px;min-width:180px}
+.header-search input{
+  width:100%;padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.header-search input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px var(--primary-light)}
+.suggest{
+  position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);max-height:260px;overflow:auto;display:none;z-index:50;
+}
+.suggest.show{display:block}
+.suggest button{display:block;width:100%;text-align:left;padding:.5rem .9rem;font-size:.9rem;color:var(--ink-soft)}
+.suggest button:hover{background:var(--primary-light);color:var(--primary-dark)}
+.suggest p{padding:.6rem .9rem;font-size:.87rem;color:var(--muted)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#eaf2ff 0%,#f7fbff 45%,#eff6ff 100%);
+  position:relative;overflow:hidden;
+  padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(31,111,235,.16),rgba(255,122,47,.06));pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero .lead{margin-top:1rem;color:var(--ink-soft);font-size:1rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:.2s;text-decoration:none;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--primary-light)}
+.btn-ghost:hover{background:var(--primary-light);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--ink);letter-spacing:.5px}
+.hero-card{
+  background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:1.4rem;border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin-bottom:.9rem;color:var(--ink)}
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;background:var(--bg);border:1px solid var(--line);
+  font-size:.84rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover,.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.hero-list{list-style:none;margin-top:1rem;display:grid;gap:.6rem}
+.hero-list li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-soft)}
+.hero-list li b{color:var(--ink);font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto;margin-top:.55rem}
+
+/* Section base */
+section{padding:3.2rem 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin-top:.6rem;font-size:.96rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--primary);background:var(--primary-light);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* categories */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem}
+.cat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:.25s;position:relative;overflow:hidden;
+}
+.cat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9dcff}
+.cat-card .ico{font-size:1.6rem;display:block;margin-bottom:.5rem}
+.cat-card h3{font-size:1.02rem;margin-bottom:.35rem}
+.cat-card p{font-size:.88rem;color:var(--ink-soft)}
+.cat-card .count{display:block;margin-top:.6rem;font-size:.8rem;color:var(--primary-dark);font-weight:600}
+
+/* filters */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.filter-bar .label{font-size:.86rem;color:var(--muted)}
+.fbtn{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);transition:.2s;
+}
+.fbtn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.fbtn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+.post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:6px;background:var(--primary-light);color:var(--primary-dark);font-weight:600;align-self:flex-start}
+.post h3{font-size:1.02rem;line-height:1.45}
+.post p{font-size:.88rem;color:var(--ink-soft)}
+.post-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.8rem;color:var(--muted);padding-top:.4rem}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--muted);padding:.25rem .55rem;border-radius:8px;transition:.2s}
+.like-btn:hover,.like-btn.liked{color:var(--accent);background:#fff3ec}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.show{display:block}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .4rem}
+.step p{font-size:.88rem;color:var(--ink-soft)}
+
+/* data band */
+.band{background:linear-gradient(135deg,var(--primary-dark),#2b7dff);color:#fff}
+.band h2{color:#fff}
+.band .sec-head p{color:rgba(255,255,255,.85)}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.band-item{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:1.3rem}
+.band-item strong{display:block;font-size:1.7rem;letter-spacing:1px}
+.band-item span{font-size:.86rem;color:rgba(255,255,255,.85)}
+
+/* news / article list */
+.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;align-items:start}
+.news-list{display:grid;gap:.9rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);transition:.25s;
+}
+.news:hover{box-shadow:var(--shadow-hover);border-color:#c9dcff}
+.news h3{font-size:1rem;margin-bottom:.35rem}
+.news p{font-size:.88rem;color:var(--ink-soft)}
+.news .news-meta{font-size:.78rem;color:var(--muted);margin-top:.5rem}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);margin-bottom:1.1rem}
+.aside-card h3{font-size:1rem;margin-bottom:.7rem}
+.rank{list-style:none;display:grid;gap:.6rem}
+.rank li{display:flex;gap:.7rem;font-size:.9rem;color:var(--ink-soft)}
+.rank li i{
+  font-style:normal;width:22px;height:22px;flex:0 0 auto;border-radius:6px;background:var(--bg);
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;color:var(--primary-dark)
+}
+.rank li:nth-child(-n+3) i{background:var(--primary);color:#fff}
+.aside-note{font-size:.86rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .plus{color:var(--primary);font-size:1.2rem;transition:.25s;flex:0 0 auto}
+.faq.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.9rem}
+.faq.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* CTA */
+.cta{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:2rem;text-align:center}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta p{color:var(--ink-soft);margin:.7rem auto 1.4rem;max-width:40em;font-size:.95rem}
+.cta-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#0f1a2b;color:#c6d2e3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a{color:#c6d2e3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8b9bb4}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,111,235,.35);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16202f;color:#fff;
+  padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{position:fixed;inset:0;background:rgba(15,26,43,.6);display:none;place-items:center;z-index:300;padding:1rem}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(420px,92vw);box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal-panel h3{font-size:1.1rem;margin-bottom:.6rem}
+.modal-panel p{font-size:.9rem;color:var(--ink-soft);}
+.modal-panel .m-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.m-close{width:100%;text-align:center;margin-top:1rem;color:var(--muted);font-size:.85rem}
+
+/* responsive */
+@media (min-width:1024px){
+  .hero{padding:4rem 0 3.4rem}
+}
+@media (max-width:900px){
+  .hero-grid,.two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{gap:.7rem}
+  .nav-toggle{display:block;order:3;margin-left:auto}
+  .header-search{order:4;flex-basis:100%}
+  .main-nav{
+    order:5;flex-basis:100%;display:none;border-top:1px solid var(--line);padding-top:.6rem;margin-left:0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.55rem .7rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .brand-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{gap:1.1rem}
+  .btn{padding:.6rem 1.1rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="58同城首页官网">58同城<span>官网</span></a>
+
+    <div class="header-search">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索分类：租房、招聘、二手交易…" autocomplete="off">
+      <div class="suggest" id="suggestBox" role="listbox" aria-label="搜索建议"></div>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories">分类服务</a></li>
+        <li><a href="#services">信息精选</a></li>
+        <li><a href="#process">使用流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">本地生活服务平台</span>
+        <h1>58同城首页官网，让<em>找房、找工作、找服务</em>都在一个入口完成</h1>
+        <p class="lead">从租房买房到招聘求职，从二手闲置到搬家维修，58同城首页官网汇集全国城市的分类信息。无论你刚来一座陌生的城市，还是想在熟悉的生活里做点改变，这里都能找到线索与答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">浏览热门信息</a>
+          <a class="btn btn-ghost" href="#process">了解发布流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>300+</strong>覆盖城市</div>
+          <div><strong>28个</strong>一级分类</div>
+          <div><strong>每日</strong>更新线索</div>
+          <div><strong>4.8亿</strong>年活跃用户</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>今日热门入口</h2>
+        <div class="chip-row" id="heroChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="rent">租房</button>
+          <button class="chip" data-filter="job">招聘</button>
+          <button class="chip" data-filter="second">二手交易</button>
+          <button class="chip" data-filter="house">家政维修</button>
+        </div>
+        <ul class="hero-list">
+          <li><span class="dot"></span><span><b>房源核验：</b>贴近地铁与商圈的真实在租房源，支持按价格与面积筛选</span></li>
+          <li><span class="dot"></span><span><b>职位直连：</b>本地招聘信息按薪资、行业、经验归类，投递路径更短</span></li>
+          <li><span class="dot"></span><span><b>闲置流转：</b>同在城市的买卖双方当面看货，交易成本更低</span></li>
+          <li><span class="dot"></span><span><b>上门服务：</b>家政、维修、搬家按需预约，评价公开可查</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">分类服务</span>
+        <h2>28个一级分类，覆盖城市生活的日常所需</h2>
+        <p>58同城首页官网把分散在城市里的信息整理成清晰的分类。用户按需求进入对应频道，用一次搜索就能触达公寓、写字楼、社区商铺与本地上门服务。</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">🏠</span>
+          <h3>房屋租售</h3>
+          <p>整租、合租、写字楼与商铺信息按区域与预算分层展示，方便快速比对。</p>
+          <span class="count">日均更新 12,000+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">💼</span>
+          <h3>招聘求职</h3>
+          <p>覆盖餐饮、物流、零售、技术等行业的本地岗位，支持薪资与经验筛选。</p>
+          <span class="count">日均更新 9,800+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">📦</span>
+          <h3>二手交易</h3>
+          <p>手机、家电、办公设备、骑行工具等闲置物品，同城面交更省心。</p>
+          <span class="count">日均更新 7,400+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">🧰</span>
+          <h3>家政维修</h3>
+          <p>保洁、收纳、家电清洗与管道疏通，支持按区域选择上门时间。</p>
+          <span class="count">日均更新 5,600+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">🚚</span>
+          <h3>搬家运输</h3>
+          <p>同城搬运、跨城运输与家具拆装，按车型与楼层给出报价参考。</p>
+          <span class="count">日均更新 3,200+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">🚗</span>
+          <h3>车辆服务</h3>
+          <p>二手车源、租车与维修养护，车况说明与保养记录更易核实。</p>
+          <span class="count">日均更新 2,900+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">🐾</span>
+          <h3>宠物服务</h3>
+          <p>寄养、洗护与用品交易，社区型门店的信息更新更快。</p>
+          <span class="count">日均更新 1,800+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="ico" aria-hidden="true">🎓</span>
+          <h3>教育培训</h3>
+          <p>职业技能、语言与兴趣课程，课程时长与开班地点一目了然。</p>
+          <span class="count">日均更新 1,500+ 条</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">信息精选</span>
+        <h2>正在发生的生活信息，按类型快速筛选</h2>
+        <p>下面的精选内容来自不同城市的真实发布场景。点击标签可以切换类别，也可以在上方搜索框输入关键词进行过滤；每一条信息都标注了所在区域与更新时间，便于判断时效。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="信息类型筛选">
+        <span class="label">类型：</span>
+        <button class="fbtn active" data-cat="all">全部</button>
+        <button class="fbtn" data-cat="rent">租房</button>
+        <button class="fbtn" data-cat="job">招聘</button>
+        <button class="fbtn" data-cat="second">二手交易</button>
+        <button class="fbtn" data-cat="house">家政维修</button>
+      </div>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-cat="rent" data-title="地铁口整租一居 近商圈 精装拎包入住">
+          <img src="https://picsum.photos/seed/rent58a/640/400" alt="地铁口整租一居室的客厅，带落地窗与独立厨卫" loading="lazy">
+          <div class="post-body">
+            <span class="tag">租房</span>
+            <h3>地铁口整租一居，近商圈精装拎包入住</h3>
+            <p>步行至地铁站约六分钟，楼下有便利店与生鲜店。房源带独立厨卫，家电齐全，适合单人通勤或情侣居住。</p>
+            <div class="post-meta">
+              <span>城东片区 · 今天更新</span>
+              <button class="like-btn" data-like="0">♥ <span>23</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="rent" data-title="合租次卧 押一付一 生活设施完善">
+          <img src="https://picsum.photos/seed/rent58b/640/400" alt="合租公寓的次卧，配备书桌与衣柜，采光良好" loading="lazy">
+          <div class="post-body">
+            <span class="tag">租房</span>
+            <h3>合租次卧，押一付一，生活设施完善</h3>
+            <p>三室一厅中的次卧，室友为上班族。公共区域每周有清洁，水电按实际用量分摊。</p>
+            <div class="post-meta">
+              <span>高新区 · 2小时前更新</span>
+              <button class="like-btn" data-like="0">♥ <span>16</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="job" data-title="门店店员招聘 五险一金 排班灵活">
+          <img src="https://picsum.photos/seed/job58a/640/400" alt="连锁门店内景，店员正在整理货架商品" loading="lazy">
+          <div class="post-body">
+            <span class="tag">招聘</span>
+            <h3>门店店员招聘，五险一金，排班灵活</h3>
+            <p>负责商品陈列与收银，接受无经验者，提供带薪培训。每周休两天，节假日另有补贴。</p>
+            <div class="post-meta">
+              <span>中心城区 · 今天更新</span>
+              <button class="like-btn" data-like="0">♥ <span>31</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="job" data-title="仓库分拣员 日结 班车接送">
+          <img src="https://picsum.photos/seed/job58b/640/400" alt="仓库内分拣工作台，托盘上摆放待入库的包裹" loading="lazy">
+          <div class="post-body">
+            <span class="tag">招聘</span>
+            <h3>仓库分拣员，日结班次，有班车接送</h3>
+            <p>早晚两个班次可选，工作内容为扫码分拣与打包。提供工作餐，女生宿舍可协助安排。</p>
+            <div class="post-meta">
+              <span>物流园区 · 5小时前更新</span>
+              <button class="like-btn" data-like="0">♥ <span>18</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="second" data-title="九成新办公椅 同城自提 可小刀">
+          <img src="https://picsum.photos/seed/second58a/640/400" alt="九成新的黑色网布办公椅，带可调节扶手" loading="lazy">
+          <div class="post-body">
+            <span class="tag">二手交易</span>
+            <h3>九成新办公椅，同城自提，可小刀</h3>
+            <p>因公司搬迁处理，椅面完好无破损，气压杆升降正常。仅支持同城自提，可当面试坐。</p>
+            <div class="post-meta">
+              <span>西部办公区 · 昨天更新</span>
+              <button class="like-btn" data-like="0">♥ <span>12</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="second" data-title="闲置电动车 电池健康 有发票">
+          <img src="https://picsum.photos/seed/second58b/640/400" alt="停放在车库内的电动自行车，车身成色较新" loading="lazy">
+          <div class="post-body">
+            <span class="tag">二手交易</span>
+            <h3>闲置电动车，电池健康，附购买发票</h3>
+            <p>通勤代步使用一年，续航稳定。刹车与灯光均已检查，可陪同试骑后当面交易。</p>
+            <div class="post-meta">
+              <span>城南片区 · 3小时前更新</span>
+              <button class="like-btn" data-like="0">♥ <span>27</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="house" data-title="深度保洁四小时 家庭与办公均可">
+          <img src="https://picsum.photos/seed/house58a/640/400" alt="保洁人员正在擦拭厨房台面，工具摆放整齐" loading="lazy">
+          <div class="post-body">
+            <span class="tag">家政维修</span>
+            <h3>深度保洁四小时，家庭与办公空间均可</h3>
+            <p>自带清洁工具与耗材，覆盖厨房、卫生间、地面与玻璃。可按小时或按套计价，支持周末预约。</p>
+            <div class="post-meta">
+              <span>全城服务 · 今天更新</span>
+              <button class="like-btn" data-like="0">♥ <span>21</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="house" data-title="空调清洗维修 快速上门 明码标价">
+          <img src="https://picsum.photos/seed/house58b/640/400" alt="技术人员正在对壁挂空调进行拆卸清洗" loading="lazy">
+          <div class="post-body">
+            <span class="tag">家政维修</span>
+            <h3>空调清洗维修，快速上门，明码标价</h3>
+            <p>拆洗过滤网与蒸发器，同步检测制冷效果。上门前确认价格区间，不额外收取检测费。</p>
+            <div class="post-meta">
+              <span>中心城区 · 1小时前更新</span>
+              <button class="like-btn" data-like="0">♥ <span>14</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的信息，换个关键词试试，例如“租房”“招聘”“保洁”。</div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用流程</span>
+        <h2>发布与查找信息，只需要四个步骤</h2>
+        <p>58同城首页官网把信息发布与查找的路径做得更短。无论是想出租一间房，还是想找一位靠谱的维修师傅，都可以按照下面的顺序完成。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择分类</h3>
+          <p>根据需求进入房屋租售、招聘求职、二手交易或家政维修等频道，定位到所在城市与区域。</p>
+        </article>
+        <article class="step">
+          <h3>填写信息</h3>
+          <p>描述房源位置、岗位要求、物品成色或服务内容，补充价格与联系方式，方便对方快速判断。</p>
+        </article>
+        <article class="step">
+          <h3>核验展示</h3>
+          <p>系统对明显异常的信息进行拦截，通过的线索进入对应频道展示，并标注发布时间。</p>
+        </article>
+        <article class="step">
+          <h3>沟通成交</h3>
+          <p>双方在页面内直接联系，约定看房、面试、面交或上门时间，完成本地生活场景的对接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">平台数据</span>
+        <h2>数据背后，是一座座城市真实的生活节奏</h2>
+        <p>从清晨的招聘信息到深夜的房源浏览，58同城首页官网持续记录城市流动的轨迹。下面的数字反映平台在本地生活服务中的日常活跃度。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-item"><strong>300+</strong><span>覆盖城市与地区</span></div>
+        <div class="band-item"><strong>28</strong><span>一级分类频道</span></div>
+        <div class="band-item"><strong>4.8亿</strong><span>年活跃用户规模</span></div>
+        <div class="band-item"><strong>98.6%</strong><span>信息审核通过率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2>本地生活服务观察：房源、岗位与用工的动态</h2>
+        <p>城市租房需求与招聘季节的变化，会直接影响每个人的选择。以下资讯从平台数据与本地服务场景出发，梳理近期值得关注的动向。</p>
+      </div>
+      <div class="two-col">
+        <div class="news-list">
+          <article class="news">
+            <h3>毕业季租房需求上升，小户型整租关注度提升</h3>
+            <p>进入夏秋交替阶段，临近地铁与产业园区的小户型房源咨询量明显增加。租客更关注押付方式与生活配套，带独立厨卫的房源在筛选列表中保持较高点击率。平台数据显示，合租房源在核心商圈周边依然占据较大比重，通勤时间成为决定成交速度的关键因素。</p>
+            <span class="news-meta">2026年12月3日 · 房屋租售</span>
+          </article>
+          <article class="news">
+            <h3>零售与物流岗位持续放量，灵活用工需求增加</h3>
+            <p>年末消费旺季带动门店店员、仓配分拣等岗位的招聘需求。与往年相比，更多企业开始提供弹性排班与日结选项，吸引希望兼顾时间安排的求职者。招聘方在岗位描述中更强调培训体系与晋升路径，求职者的筛选重点则集中在薪资结构与工作强度。</p>
+            <span class="news-meta">2026年12月2日 · 招聘求职</span>
+          </article>
+          <article class="news">
+            <h3>二手交易回暖，家电与骑行工具成热门品类</h3>
+            <p>搬家、换季与设备升级催生了一批闲置物品，同城面交成为主流交易方式。家电、办公家具与电动骑行工具的发布量环比提升，买家普遍关注成色说明与使用记录。平台建议交易双方当面验货，并在沟通中确认价格是否含配件。</p>
+            <span class="news-meta">2026年12月1日 · 二手交易</span>
+          </article>
+          <article class="news">
+            <h3>家政维修预约高峰提前，服务评价影响下单决策</h3>
+            <p>随着气温下降，空调清洗、地暖检修与管道疏通等需求增加。用户在预约时更看重价格透明度与上门时效，公开的服务评价成为重要参考。部分服务商推出套餐制，将单次上门与定期养护结合，减少重复沟通成本。</p>
+            <span class="news-meta">2026年11月29日 · 家政维修</span>
+          </article>
+        </div>
+
+        <aside>
+          <div class="aside-card">
+            <h3>本周热门搜索</h3>
+            <ul class="rank">
+              <li><i>1</i><span>地铁口整租一居</span></li>
+              <li><i>2</i><span>门店店员招聘</span></li>
+              <li><i>3</i><span>同城二手电动车</span></li>
+              <li><i>4</i><span>深度保洁上门</span></li>
+              <li><i>5</i><span>仓库分拣日结</span></li>
+              <li><i>6</i><span>合租次卧押一付一</span></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>发布小贴士</h3>
+            <p class="aside-note">写清位置、价格与时间，附上实拍图片，信息更容易被看到。描述中避免出现模糊表述，具体到楼层、面积、班次或服务范围，能显著提高沟通效率。发布后如状态变化，请及时更新或下架。</p>
+          </div>
+          <div class="aside-card">
+            <h3>安全提醒</h3>
+            <p class="aside-note">看房尽量选择白天并结伴前往；线上交易请勿提前支付大额定金；面试前确认企业地址与岗位内容。遇到疑似虚假信息，可通过页面反馈入口举报，平台会进行核实处理。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于58同城首页官网，你可能想了解这些</h2>
+        <p>下面整理了使用平台时最常被问到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">58同城首页官网主要提供哪些服务？<span class="plus">+</span></button>
+          <div class="faq-a"><p>平台覆盖房屋租售、招聘求职、二手交易、家政维修、搬家运输、车辆服务、宠物服务与教育培训等分类。用户可以在首页按频道进入，也可以直接搜索关键词，快速找到本地信息。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">如何保证房源和招聘信息的真实性？<span class="plus">+</span></button>
+          <div class="faq-a"><p>平台对发布内容进行机器与人工结合审核，对异常价格、模糊描述与疑似重复发布的信息进行拦截。用户也可以在详情页提交反馈，经核实后相关线索会被下架或标记。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">发布信息需要收费吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>基础分类信息可以免费发布。部分需要置顶、加急或多次曝光的服务属于增值项目，用户可按需选择。发布前页面会明确显示费用与展示周期。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">在平台上交流需要注意什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议通过页面内的联系功能沟通，避免在陌生链接中输入个人信息。涉及付款时请保留凭证，看房、面试与上门服务尽量选择公共场所或白天时段。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">如何修改或下架已经发布的信息？<span class="plus">+</span></button>
+          <div class="faq-a"><p>登录发布账号后，在个人中心找到对应条目即可编辑价格、描述或状态。房源已租出、岗位已招满、物品已售出时，建议及时下架，避免持续占用沟通时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把生活需求交给58同城首页官网</h2>
+        <p>无论是刚到一个新城市，还是想为日常做一次调整，58同城首页官网都希望成为你可靠的本地生活入口。发布一条信息，或者找一条线索，从一个更近的选择开始。</p>
+        <div class="cta-btns">
+          <a class="btn btn-primary" href="#services">查看精选信息</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>58同城首页官网</h3>
+        <p>本地生活服务平台，聚合房屋租售、招聘求职、二手交易与家政维修等分类信息，帮助用户在城市里高效解决日常需求。</p>
+      </div>
+      <div>
+        <h3>热门频道</h3>
+        <ul>
+          <li><a href="#categories">房屋租售</a></li>
+          <li><a href="#categories">招聘求职</a></li>
+          <li><a href="#categories">二手交易</a></li>
+          <li><a href="#categories">家政维修</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#process">发布流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">信息审核说明</a></li>
+          <li><a href="#faq">发布规范</a></li>
+          <li><a href="#faq">安全交易提醒</a></li>
+          <li><a href="#faq">举报与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 58同城首页官网 · 本页内容为平台服务介绍</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>感谢你的反馈。请描述遇到的情况，我们会在核实后进行相应处理。</p>
+    <textarea id="reportText" rows="3" placeholder="例如：招聘信息中的岗位描述与实际不符" style="width:100%;margin-top:.8rem;padding:.6rem;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:.9rem"></textarea>
+    <div class="m-actions">
+      <button class="btn btn-ghost" id="reportCancel">取消</button>
+      <button class="btn btn-primary" id="reportSubmit">提交</button>
+    </div>
+    <button class="m-close" id="reportClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 搜索建议
+  var searchInput = document.getElementById('siteSearch');
+  var suggestBox = document.getElementById('suggestBox');
+  var keywords = ['租房','合租','招聘','日结','二手交易','电动车','家政保洁','空调清洗','搬家','宠物寄养','教育培训','商铺出租'];
+  function buildSuggest(list, note){
+    suggestBox.innerHTML = '';
+    if(!list.length){
+      var p = document.createElement('p');
+      p.textContent = note || '未找到相关分类，试试“租房”或“招聘”';
+      suggestBox.appendChild(p);
+    } else {
+      list.forEach(function(k){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = k;
+        b.addEventListener('click', function(){
+          searchInput.value = k;
+          suggestBox.classList.remove('show');
+          filterPosts();
+        });
+        suggestBox.appendChild(b);
+      });
+    }
+    suggestBox.classList.add('show');
+  }
+  searchInput.addEventListener('input', function(){
+    var v = searchInput.value.trim();
+    if(!v){ suggestBox.classList.remove('show'); filterPosts(); return; }
+    buildSuggest(keywords.filter(function(k){ return k.indexOf(v) !== -1; }));
+    filterPosts();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ suggestBox.classList.remove('show'); filterPosts(); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.header-search')) suggestBox.classList.remove('show');
+  });
+
+  // 分类筛选
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function filterPosts(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.dataset.cat;
+      var text = (p.dataset.title + ' ' + p.textContent).toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchQ = (!q || text.indexOf(q) !== -1);
+      var show = matchCat && matchQ;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  document.querySelectorAll('.fbtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.fbtn').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      filterPosts();
+    });
+  });
+
+  var heroChips = document.getElementById('heroChips');
+  heroChips.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click', function(){
+      heroChips.querySelectorAll('.chip').forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      var f = c.dataset.filter;
+      var target = document.querySelector('.fbtn[data-cat="' + f + '"]');
+      if(target){ target.click(); }
+      document.getElementById('services').scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+    });
+  });
+
+  // FAQ展开
+  document.querySelectorAll('.faq .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 反馈弹窗
+  var modal = document.getElementById('reportModal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('copyLink').addEventListener('contextmenu', function(e){
+    e.preventDefault(); openModal();
+  });
+  var footerLinks = document.querySelectorAll('.site-footer a[href="#faq"]');
+  footerLinks.forEach(function(a){
+    a.addEventListener('contextmenu', function(e){ e.preventDefault(); openModal(); });
+  });
+  document.getElementById('reportCancel').addEventListener('click', closeModal);
+  document.getElementById('reportClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    closeModal();
+    showToast(t ? '反馈已提交，感谢你的补充' : '请先填写反馈内容');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  filterPosts();
+})();
+</script>
+</body>
+</html>
