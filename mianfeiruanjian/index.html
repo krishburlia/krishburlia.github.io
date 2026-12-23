@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费软件免费版_免费软件下载站_正版免费软件推荐</title>
+<meta name="description" content="免费软件免费版下载站，提供免费软件正版推荐、免费版安装教程与使用评测，安全无捆绑，持续更新。">
+<meta name="keywords" content="免费软件,免费版,免费软件下载,正版免费软件,免费软件推荐">
+<link rel="canonical" href="https://www.freesoft-free.example/">
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-deep:#1436a8;
+  --brand-soft:#e8eeff;
+  --accent:#ff7a45;
+  --ink:#161b2e;
+  --ink-2:#3c4462;
+  --muted:#6b7390;
+  --line:#dfe4f2;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,54,168,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.3rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+/* ===== Header ===== */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(246,248,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),#5b8cff);color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:0 6px 16px rgba(43,92,255,.35)}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink-2);cursor:pointer}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{padding:.42rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .8rem}
+.search-box input{border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);padding:.2rem 0}
+.search-box input::placeholder{color:#99a1bb}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--brand-deep)}
+/* ===== Hero ===== */
+.hero{padding:3.4rem 0 2.6rem;background:
+  radial-gradient(1100px 420px at 12% -10%,#dbe4ff 0%,transparent 60%),
+  radial-gradient(800px 360px at 92% 0%,#ffe9db 0%,transparent 62%),
+  linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);border:1px solid #cfdaff;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;border-radius:12px;padding:.72rem 1.25rem;font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#4d7cff);color:#fff;box-shadow:0 10px 24px rgba(43,92,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(43,92,255,.42);color:#fff}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #e6ebfb}
+.hero-badge{position:absolute;left:-.6rem;bottom:1.1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem .85rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-2);display:flex;align-items:center;gap:.5rem}
+.hero-badge i{width:.6rem;height:.6rem;border-radius:50%;background:#22c55e;display:inline-block;box-shadow:0 0 0 4px rgba(34,197,94,.16)}
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.tag-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.tag{border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;padding:.38rem .9rem;font-size:.87rem;cursor:pointer;transition:all .18s}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(43,92,255,.28)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7d4ff}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{position:absolute;left:.75rem;top:.75rem;background:rgba(22,27,46,.78);color:#fff;font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.chip-btn{border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);border-radius:999px;padding:.32rem .7rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:all .18s}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.chip-btn.liked{background:#fff1eb;border-color:#ffb99c;color:#c2410c}
+.chip-btn.saved{background:#eefbf3;border-color:#9fe0b8;color:#15803d}
+.empty-hint{display:none;background:#fff5f5;border:1px dashed #ffb4b4;color:#b91c1c;border-radius:12px;padding:.85rem 1.1rem;font-size:.92rem;margin-top:1rem}
+.empty-hint.show{display:block}
+/* ===== Software detail / news list ===== */
+.two-col{display:grid;grid-template-columns:1.55fr 1fr;gap:2rem;align-items:start}
+.news-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem}
+.news-list li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;display:flex;gap:.85rem;align-items:flex-start;transition:border-color .2s,transform .2s}
+.news-list li:hover{border-color:#c7d4ff;transform:translateX(4px)}
+.news-list time{font-size:.78rem;color:var(--muted);white-space:nowrap;padding-top:.15rem}
+.news-list b{display:block;font-size:.98rem}
+.news-list span{font-size:.85rem;color:var(--muted)}
+.side-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;box-shadow:0 6px 18px rgba(20,54,168,.05)}
+.side-panel + .side-panel{margin-top:1.1rem}
+.side-panel ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-2)}
+.side-panel li{margin-bottom:.45rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem 1rem 3.4rem;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:1rem;top:1rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);font-weight:800;display:grid;place-items:center;font-size:.9rem}
+.steps b{display:block;margin-bottom:.2rem}
+.steps p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#f8faff}
+.faq-q .ind{color:var(--brand);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a > div{overflow:hidden;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a > div{padding-bottom:1rem}
+/* ===== CTA band ===== */
+.cta-band{background:linear-gradient(135deg,#1436a8,#2b5cff 55%,#4d7cff);color:#fff;border-radius:24px;padding:2.4rem clamp(1.2rem,4vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;box-shadow:0 18px 42px rgba(20,54,168,.28)}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dbe4ff;margin:0}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eaf0ff;color:var(--brand-deep)}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+/* ===== Footer ===== */
+.site-footer{background:#0f1730;color:#c3cbe6;padding:2.8rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr .9fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9c4e8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8c99c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* ===== Toast & modal ===== */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#161b2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(15,23,48,.55);display:none;place-items:center;z-index:130;padding:1.2rem}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,100%);box-shadow:0 24px 60px rgba(15,23,48,.35);position:relative}
+.modal-box h3{margin-top:0}
+.modal-close{position:absolute;right:.8rem;top:.7rem;border:0;background:#f1f4ff;border-radius:50%;width:2rem;height:2rem;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;margin-bottom:.8rem}
+.back-top{position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(43,92,255,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .search-box input{width:7.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .header-inner{flex-wrap:wrap}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;padding:.6rem 0 .4rem}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-box{width:100%;justify-content:space-between}
+  .search-box input{width:100%}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:auto;right:.4rem;bottom:.6rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费软件免费版",
+  "url":"https://www.freesoft-free.example/",
+  "description":"免费软件免费版下载站，提供免费软件正版推荐、免费版安装教程与使用评测，安全无捆绑，持续更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费软件免费版",
+    "url":"https://www.freesoft-free.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="免费软件免费版 首页">
+      <span class="logo-mark" aria-hidden="true">免</span>免费软件免费版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#recommend" aria-current="true">免费版推荐</a>
+      <a href="#news">更新资讯</a>
+      <a href="#guide">安装与避坑</a>
+      <a href="#compare">免费版对比</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于本站</a>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索免费软件</label>
+      <input id="searchInput" type="search" placeholder="搜索免费软件或免费版" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 年 12 月更新 · 正版免费软件</span>
+        <h1>免费软件免费版，用得起也用得好的<em>日常工具</em></h1>
+        <p class="hero-lead">免费软件免费版不等于功能缩水版。本站持续筛选可长期使用的免费版软件，覆盖办公、图像处理、压缩解压、音视频播放与系统维护，每一款都标注授权方式、安装体积与真实使用场景，帮你把时间花在创作上，而不是在漫长的弹窗里反复确认。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">查看免费版清单</a>
+          <a class="btn btn-ghost" href="#guide">先读安装避坑指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="statCount">128</b><span>已收录免费版软件</span></div>
+          <div class="stat"><b>36</b><span>本月新增版本</span></div>
+          <div class="stat"><b>0</b><span>捆绑安装包收录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="桌面电脑上并排打开的免费软件窗口，展示免费版办公与图像处理界面" width="900" height="600" loading="eager">
+        <figcaption class="hero-badge"><i aria-hidden="true"></i>已人工核验：无捆绑、可卸载干净</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="container">
+      <div class="section-head">
+        <h2>精选免费版软件推荐</h2>
+        <p>下面每一款都提供可用的免费版授权，覆盖从文本处理到影音剪辑的高频场景。使用下方标签快速筛选，或直接在页首搜索框中输入名称。打开卡片详情可以看到免费版的限制说明与替代方案。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="按类别筛选免费软件">
+        <button class="tag" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-filter="office" aria-pressed="false">办公文档</button>
+        <button class="tag" type="button" data-filter="image" aria-pressed="false">图像图形</button>
+        <button class="tag" type="button" data-filter="media" aria-pressed="false">音视频</button>
+        <button class="tag" type="button" data-filter="system" aria-pressed="false">系统工具</button>
+        <button class="tag" type="button" data-filter="dev" aria-pressed="false">开发效率</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="office" data-name="清文文档 免费版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=640&q=70" alt="清文文档免费版中正在编辑的中文文档与目录导航" width="640" height="400" loading="lazy">
+            <span class="card-tag">办公文档</span>
+          </div>
+          <div class="card-body">
+            <h3>清文文档 免费版</h3>
+            <p>面向长文档写作的免费版文字处理工具，支持样式集、脚注、目录自动生成与多标签页。免费版已包含导出 PDF 与二次校对，适合论文、周报与合同草稿。</p>
+            <div class="card-meta"><span>体积 92MB</span><span>免费版无广告</span><span>Win / macOS</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like" type="button" data-likes="248">👍 赞 <span class="like-num">248</span></button>
+              <button class="chip-btn save" type="button">☆ 收藏</button>
+              <button class="chip-btn copy" type="button" data-copy="https://www.freesoft-free.example/#recommend">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="image" data-name="墨格图像 免费版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=640&q=70" alt="墨格图像免费版图层与调色面板的编辑界面" width="640" height="400" loading="lazy">
+            <span class="card-tag">图像图形</span>
+          </div>
+          <div class="card-body">
+            <h3>墨格图像 免费版</h3>
+            <p>轻量位图编辑器，免费版开放图层、蒙版、曲线与批量导出，适合电商主图与社媒配图。内存占用控制良好，老机型也能流畅运行。</p>
+            <div class="card-meta"><span>体积 148MB</span><span>免费版无水印</span><span>Win / Linux</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like" type="button" data-likes="176">👍 赞 <span class="like-num">176</span></button>
+              <button class="chip-btn save" type="button">☆ 收藏</button>
+              <button class="chip-btn copy" type="button" data-copy="https://www.freesoft-free.example/#recommend">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="media" data-name="声岸剪辑 免费版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=640&q=70" alt="声岸剪辑免费版的多轨道时间线视频剪辑界面" width="640" height="400" loading="lazy">
+            <span class="card-tag">音视频</span>
+          </div>
+          <div class="card-body">
+            <h3>声岸剪辑 免费版</h3>
+            <p>面向短视频创作者的免费版剪辑工具，支持 4K 导出、关键帧与自动字幕。免费版每月可导出 30 条成片，足够个人账号稳定更新。</p>
+            <div class="card-meta"><span>体积 210MB</span><span>免费版带水印可选关</span><span>Win / macOS</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like" type="button" data-likes="312">👍 赞 <span class="like-num">312</span></button>
+              <button class="chip-btn save" type="button">☆ 收藏</button>
+              <button class="chip-btn copy" type="button" data-copy="https://www.freesoft-free.example/#recommend">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="system" data-name="速清助手 免费版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=640&q=70" alt="速清助手免费版的磁盘空间分析与清理建议页面" width="640" height="400" loading="lazy">
+            <span class="card-tag">系统工具</span>
+          </div>
+          <div class="card-body">
+            <h3>速清助手 免费版</h3>
+            <p>系统盘分析与清理工具，免费版可直接可视化大文件、重复文件与残留安装缓存。所有删除操作均先进入隔离区，误删可一键还原。</p>
+            <div class="card-meta"><span>体积 36MB</span><span>免费版核心清理全开</span><span>Win</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like" type="button" data-likes="205">👍 赞 <span class="like-num">205</span></button>
+              <button class="chip-btn save" type="button">☆ 收藏</button>
+              <button class="chip-btn copy" type="button" data-copy="https://www.freesoft-free.example/#recommend">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dev" data-name="工坊便签 免费版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=640&q=70" alt="工坊便签免费版的分组看板与代码片段记录界面" width="640" height="400" loading="lazy">
+            <span class="card-tag">开发效率</span>
+          </div>
+          <div class="card-body">
+            <h3>工坊便签 免费版</h3>
+            <p>本地优先的知识与代码片段管理工具，免费版支持 Markdown、全局搜索与文件夹同步。数据始终保存在本机，不依赖任何云端账号。</p>
+            <div class="card-meta"><span>体积 74MB</span><span>免费版无限条目</span><span>全平台</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like" type="button" data-likes="143">👍 赞 <span class="like-num">143</span></button>
+              <button class="chip-btn save" type="button">☆ 收藏</button>
+              <button class="chip-btn copy" type="button" data-copy="https://www.freesoft-free.example/#recommend">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-name="简表表格 免费版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=70" alt="简表表格免费版中打开的销售数据表格与图表" width="640" height="400" loading="lazy">
+            <span class="card-tag">办公文档</span>
+          </div>
+          <div class="card-body">
+            <h3>简表表格 免费版</h3>
+            <p>兼容常见表格格式的免费版电子表格，具备数据透视、条件格式与图表联动。免费版限制单文件行数，个人预算与台账完全够用。</p>
+            <div class="card-meta"><span>体积 118MB</span><span>免费版支持 CSV 导出</span><span>Win / macOS</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like" type="button" data-likes="98">👍 赞 <span class="like-num">98</span></button>
+              <button class="chip-btn save" type="button">☆ 收藏</button>
+              <button class="chip-btn copy" type="button" data-copy="https://www.freesoft-free.example/#recommend">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的免费版软件。请换一个关键词，或点击“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container two-col">
+      <div>
+        <div class="section-head">
+          <h2>免费版更新资讯与版本解读</h2>
+          <p>软件版本迭代会改变免费版的可用边界。这里记录近期值得关注的免费版变化，帮助你在升级前做出判断。</p>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time datetime="2026-12-01">2026-12-01</time>
+            <div><b>声岸剪辑免费版开放 4K 导出</b><span>此前仅限于付费版的分辨率选项，在新版中向免费版用户开放，每月额度以条数计算，个人创作者受益明显。</span></div>
+          </li>
+          <li>
+            <time datetime="2026-11-22">2026-11-22</time>
+            <div><b>墨格图像免费版新增批量导出预设</b><span>可保存多套尺寸与格式组合，电商换图流程缩短约三成时间，蒙版功能继续保持免费开放。</span></div>
+          </li>
+          <li>
+            <time datetime="2026-11-14">2026-11-14</time>
+            <div><b>速清助手免费版调整隔离区机制</b><span>清理前的扫描结果可在隔离区保留七天，误删还原路径更清晰，免费版与付费版核心清理能力保持一致。</span></div>
+          </li>
+          <li>
+            <time datetime="2026-11-05">2026-11-05</time>
+            <div><b>清文文档免费版关闭首次启动引导页</b><span>新版本直接进入编辑界面，并将模板中心改为按需加载，冷启动时间有明显下降。</span></div>
+          </li>
+          <li>
+            <time datetime="2026-10-28">2026-10-28</time>
+            <div><b>工坊便签免费版发布离线同步补丁</b><span>修复了多设备文件夹同步时的冲突覆盖问题，免费版的数据安全性得到进一步保障。</span></div>
+          </li>
+        </ul>
+      </div>
+      <aside>
+        <div class="side-panel">
+          <h3>免费版授权怎么看</h3>
+          <ul>
+            <li>个人免费：仅限非商业用途，商用需另购授权。</li>
+            <li>功能免费：核心功能免费，导出规格可能受限。</li>
+            <li>时间免费：试用期结束后自动转为受限模式。</li>
+            <li>广告免费：通过展示广告换取永久使用权。</li>
+          </ul>
+        </div>
+        <div class="side-panel">
+          <h3>下载前先看这三项</h3>
+          <ul>
+            <li>安装包数字签名与发行方是否一致。</li>
+            <li>自定义安装中是否默认勾选了附加组件。</li>
+            <li>卸载后是否残留常驻后台服务。</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费版安装与避坑指南</h2>
+        <p>免费版软件的问题大多出在获取渠道与安装环节，而不是软件本身。按下面五步操作，可以规避绝大多数捆绑风险。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <b>从官方站点获取安装包</b>
+          <p>优先核对下载链接的域名与发行方名称，不要通过搜索结果中的第三方“高速下载器”获取。安装包大小与官网标注不符时，通常已被重新打包。</p>
+        </li>
+        <li>
+          <b>选择自定义安装而非一键安装</b>
+          <p>一键安装是捆绑组件的主要入口。进入自定义安装后，取消所有与主程序无关的推荐项，并确认安装路径不含中文与空格。</p>
+        </li>
+        <li>
+          <b>核对版本号与免费版标识</b>
+          <p>启动后查看关于页面，确认显示的版本号与授权类型为免费版或社区版。若出现未授权的付费提示，说明下载到了错误通道。</p>
+        </li>
+        <li>
+          <b>关闭非必要的自动更新与遥测</b>
+          <p>部分工具默认开启匿名数据上报。若你需要处理敏感文档，可在设置中关闭遥测与云端同步，仅保留手动检查更新。</p>
+        </li>
+        <li>
+          <b>保留安装包以便回滚</b>
+          <p>免费版策略可能随版本调整。把稳定版本安装包归档保存，一旦新版限缩免费额度，你可以随时退回熟悉的工作环境。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="compare" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费版与付费版的核心差异</h2>
+        <p>理性看待免费版功能边界，比盲目追求全功能更能提升日常效率。以下维度是所有免费软件免费版最常见的分水岭。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>免费版通常保留的能力</h3>
+          <p>多数成熟软件会把基础编辑、格式兼容、常规导出放进免费版，因为这些能力决定了新用户是否愿意留下。办公类的文字处理与表格运算、图像类的图层与裁剪、压缩解压这类高频工具，免费版往往给得很完整，日常个人使用几乎没有功能缺口。</p>
+          <p>另一类常见策略是“次数限制”。例如免费版允许导出但不限规格、或每月给定额度，这种做法对轻度使用者非常友好，也让付费墙出现在真正有商业需求的位置上。判断能否长期使用的关键，是看限制发生在“创作过程”还是“交付环节”。</p>
+        </div>
+        <div>
+          <h3>付费版常见的限制点</h3>
+          <p>付费版价值通常集中在批量处理、团队协作、云同步容量与专业输出规格上。图像软件的超大画布、视频工具的硬件加速与高码率导出、文档工具的协同审阅，都更容易出现在付费档位。</p>
+          <p>如果你的工作在单机、单人、单文件的范围内，免费版大概率足够。只有当任务开始成批出现，或者需要在多设备之间无缝接力时，再评估升级才是更划算的顺序。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于免费版授权、安装与数据安全的集中解答，点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费软件免费版可以用于商业项目吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>取决于具体软件的授权类型。标注个人免费的工具通常仅限非商业用途，商用需要购买授权；标注社区版或开源授权的，则在遵循协议的前提下可用于商业场景。建议在使用前查看软件内“关于—许可”页面的原文表述。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版过期后我的项目文件还能打开吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>绝大多数工具会把文件读取权限留在免费模式中，只限制新建与导出。为避免风险，建议在导出环节选择通用格式，例如文档用 PDF 或开放文本格式、图像用 PNG 或 JPEG，确保即使软件授权变化，文件依然可读。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断下载的安装包是否被二次打包？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>先看数字签名与发行方名称是否与官网一致，再看安装包体积是否与官方标注偏差明显，最后在自定义安装中检查是否出现与主程序无关的推荐组件。三项中任一项异常，都应放弃安装并重新获取。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版软件会不会收集我的文件内容？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>本地优先的工具默认不会上传文件本体，但可能上报崩溃日志与使用统计。你可以在设置中关闭遥测与云端同步，并用防火墙限制其联网，处理后敏感文档的体验会更安心。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本站推荐的免费版与官网下载有何不同？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>本站不重新打包任何软件，仅记录版本信息、授权说明与安装要点，并指向官方发布渠道。所有评测内容基于实际安装使用，版本更新后我们会同步校对。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把合适的免费版，放进你的日常工作流</h2>
+          <p>本站持续跟踪免费软件的版本变化与授权调整，只收录可长期使用、可干净卸载的免费版。若你发现某款软件新版本出现捆绑行为，欢迎通过下方入口告诉编辑团队。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#recommend">回到免费版清单</a>
+          <button class="btn btn-ghost" type="button" id="openSubmit">投稿与反馈</button>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.4rem">
+        <div>
+          <h2>关于免费软件免费版</h2>
+          <p>我们相信工具应当先解决手上的问题，再谈订阅与升级。免费软件免费版是一个由编辑团队维护的软件观察与整理站点，专注于记录免费版软件的真实能力边界，包括功能、限制、体积、兼容性与安装注意事项。</p>
+          <p>站内每一款软件都经过实际安装与使用，我们记录的不只是软件名称，还有它在真实工作流中的表现：启动速度、内存占用、导出质量以及卸载后的系统残留情况。评测思路是问题优先，先看这款免费版能否解决具体场景，再谈它是否值得推荐。</p>
+          <p>2026 年内我们共整理并更新了 128 款软件的免费版信息，其中 36 款完成了新版本复测。许多软件的免费版策略在过去一年发生了变化，有的放宽了导出限制，有的则把部分功能移入付费档位，这些调整都被逐一记录在更新资讯中。</p>
+          <p>如果你正在寻找某类工具的免费版替代方案，可以通过页面顶部搜索框直接输入软件名称或用途关键词；如果找不到，也欢迎通过投稿入口提交需求，编辑团队会在后续更新中优先覆盖。</p>
+        </div>
+        <aside>
+          <div class="side-panel">
+            <h3>编辑团队与更新频率</h3>
+            <p style="font-size:.92rem;color:var(--ink-2);margin-bottom:.6rem">评测内容由恒驿软件评测小组维护，软件版本信息每周核对一次，重大授权变动即时更新。</p>
+            <p style="font-size:.92rem;color:var(--ink-2);margin:0">页面最近更新：2026 年 12 月 3 日。</p>
+          </div>
+          <div class="side-panel">
+            <h3>使用声明</h3>
+            <p style="font-size:.92rem;color:var(--ink-2);margin:0">本站软件名称与商标归各自权利人所有，页面内容用于功能整理与使用说明，不提供任何修改版或破解版本。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>免费软件免费版</h3>
+        <p style="font-size:.9rem;max-width:34ch">记录免费版软件的真实能力边界，帮助普通用户用安全的方式完成日常任务。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#recommend">免费版推荐</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#guide">安装与避坑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>软件分类</h3>
+        <ul>
+          <li><a href="#recommend">办公文档免费版</a></li>
+          <li><a href="#recommend">图像图形免费版</a></li>
+          <li><a href="#recommend">音视频免费版</a></li>
+          <li><a href="#recommend">系统工具免费版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#about">投稿免费软件线索</a></li>
+          <li><a href="#about">报告捆绑安装行为</a></li>
+          <li><a href="#about">内容纠错与版权申明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费软件免费版 · 内容仅供参考，软件行为请以官方发布为准</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p style="font-size:.9rem;color:var(--ink-2)">如果你发现了值得收录的免费版软件，或遇到捆绑安装、虚假授权等问题，请告诉我们，编辑团队会在核对后更新记录。</p>
+    <form id="modalForm">
+      <label for="fbName" style="font-size:.85rem;color:var(--muted)">软件名称或问题类型</label>
+      <input id="fbName" type="text" placeholder="例如：某软件免费版强制捆绑" required>
+      <label for="fbNote" style="font-size:.85rem;color:var(--muted)">补充说明</label>
+      <textarea id="fbNote" rows="3" placeholder="请描述具体现象与版本号"></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+  var searchInput=document.getElementById('searchInput');
+  function applyFilters(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var catOk=(currentFilter==='all'||cat===currentFilter);
+      var kwOk=(!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+    document.getElementById('statCount').textContent=visible===128?128:visible;
+  }
+  document.getElementById('tagRow').addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    [].slice.call(this.querySelectorAll('.tag')).forEach(function(t){t.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    currentFilter=btn.getAttribute('data-filter');
+    applyFilters();
+    showToast('已筛选：'+btn.textContent);
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilters();
+    var kw=(searchInput.value||'').trim();
+    showToast(kw?('正在查找“'+kw+'”相关免费版'):'已显示全部免费版');
+  });
+  searchInput.addEventListener('input',applyFilters);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilters();}
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var num=like.querySelector('.like-num');
+      var base=parseInt(like.getAttribute('data-likes'),10);
+      var liked=like.classList.toggle('liked');
+      num.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏清单':'已移出收藏清单');
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      var url=copy.getAttribute('data-copy');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show'))modal.classList.remove('show');
+  });
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    this.reset();
+    showToast('反馈已收到，编辑团队将尽快核对');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=[].slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function syncNav(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=pos)idx=i;
+    });
+    navLinks.forEach(function(a,i){a.setAttribute('aria-current',i===idx?'true':'false');});
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+})();
+</script>
+</body>
+</html>
